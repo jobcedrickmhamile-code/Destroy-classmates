@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>MASS EXECUTION</title>
+
+<style>
+
+body{
+    text-align:center;
+    background:black;
+    color:white;
+    font-family:Arial;
+}
+
+/* GAME CANVAS*/
+
+canvas{
+    background:#111;
+    border:3px solid white;
+}
+
+/* START SCREEN */
+
+#startScreen{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:black;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+/* PLAY BUTTON */
+
+button{
+    padding:20px 40px;
+    font-size:24px;
+    background:red;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+button:hover{
+    background:darkred;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- START SCREEN -->
+
+<div id="startScreen">
+
+<h1>PLAY TO YOUR DOOM</h1>
+
+<button onclick="startGame()">PLAY</button>
+
+</div>
+
+
+<h1>RUBY STYLE CHAOFAN
+</h1>
+
+<canvas id="gameCanvas" width="1200" height="700"></canvas>
+
+<script src="SCRIPTNIHOB.js"></script>
+
+<script>
+
+function startGame(){
+
+document.getElementById("startScreen").style.display="none";
+
+}
+
+</script>
+
+</body>
+
+</html>
